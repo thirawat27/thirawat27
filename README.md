@@ -1,20 +1,27 @@
- <p align="center">
+<p align="center">
  <a href="https://gitroll.io/profile/uJlzC1Sb85qgIOR2NJ1meNny8seo1" target="_blank">
-  <img  height="280px"  src="https://gitroll.io/api/badges/profiles/v1/uJlzC1Sb85qgIOR2NJ1meNny8seo1?theme=tokyoNight" alt="GitRoll Profile Badge"/>
+  <img height="280px" src="https://gitroll.io/api/badges/profiles/v1/uJlzC1Sb85qgIOR2NJ1meNny8seo1?theme=tokyoNight" alt="GitRoll Profile Badge"/>
  </a>
 </p>
 
-<div align="center" >
+<div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=thirawat27&label=Profile%20views&color=7469B6&style=for-the-badge"><br>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=thirawat27&label=Profile%20views&color=7469B6&style=for-the-badge" alt="Profile views"/>
+  </p>
 
-<a href="https://www.facebook.com/thirawat.sinlapasomsak.27/" target="blank"><img  src="https://img.shields.io/badge/Facebook-0866FF.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="thirawat sinlapasomsak"/></a>&nbsp;
-<a href="https://instagram.com/t.thun_27" target="blank"><img 
- src="https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="t.thun_27"/></a>&nbsp;
- <a href="https://dev.to/thirawat27" target="blank"><img 
- src="https://img.shields.io/badge/dev.to-0A0A0A.svg?style=for-the-badge&logo=devdotto&logoColor=white" alt="thirawat27"/></a>&nbsp;
-  <a href="https://medium.com/@thirawat27" target="blank"><img 
- src="https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white" alt="thirawat27"/></a>
+  <p>
+    <a href="https://committers.top/thailand.html" target="_blank"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fthailand%2Fthirawat27.svg&query=substring-before(substring-after((%2F%2F*%5Blocal-name()%3D'text'%5D)%5Blast()%5D%2C%20'Thailand%20')%2C%20'%20(')&label=TH%20PUBLIC%20COMMITS&style=for-the-badge&logo=github&color=7AA2F7&labelColor=1A1B26" alt="Thailand Public Commits Rank"/></a>&nbsp;
+    <a href="https://committers.top/thailand_public.html" target="_blank"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fthailand_public%2Fthirawat27.svg&query=substring-before(substring-after((%2F%2F*%5Blocal-name()%3D'text'%5D)%5Blast()%5D%2C%20'Thailand%20')%2C%20'%20(')&label=TH%20PUBLIC%20CONTRIBS&style=for-the-badge&logo=github&color=BB9AF7&labelColor=1A1B26" alt="Thailand Public Contributions Rank"/></a>&nbsp;
+    <a href="https://committers.top/thailand_private.html" target="_blank"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fthailand_private%2Fthirawat27.svg&query=substring-before(substring-after((%2F%2F*%5Blocal-name()%3D'text'%5D)%5Blast()%5D%2C%20'Thailand%20')%2C%20'%20(')&label=TH%20ALL%20CONTRIBS&style=for-the-badge&logo=github&color=7DCFFF&labelColor=1A1B26" alt="Thailand All Contributions Rank"/></a>
+  </p>
+
+  <p>
+    <a href="https://www.facebook.com/thirawat.sinlapasomsak.27/" target="_blank"><img src="https://img.shields.io/badge/Facebook-0866FF.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="thirawat sinlapasomsak"/></a>&nbsp;
+    <a href="https://instagram.com/t.thun_27" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="t.thun_27"/></a>&nbsp;
+    <a href="https://dev.to/thirawat27" target="_blank"><img src="https://img.shields.io/badge/dev.to-0A0A0A.svg?style=for-the-badge&logo=devdotto&logoColor=white" alt="thirawat27"/></a>&nbsp;
+    <a href="https://medium.com/@thirawat27" target="_blank"><img src="https://img.shields.io/badge/Medium-000000.svg?style=for-the-badge&logo=Medium&logoColor=white" alt="thirawat27"/></a>
+  </p>
 
 </div> <br>
 
@@ -30,8 +37,9 @@
   
 ### 🇹🇭 A passionate developer from Thailand
 
-* 🪴 Currently exploring and developing tech projects locally in Thailand.
-* 💻 Discover all of my projects and repositories at [github.com/thirawat27](https://github.com/thirawat27/)
+- 🪴 Currently exploring and developing tech projects locally in Thailand.
+- 🏆 Ranked among [Top GitHub Committers in Thailand](https://committers.top/thailand.html)
+- 💻 Discover all of my projects and repositories at [github.com/thirawat27](https://github.com/thirawat27/)
 - ☕ Donate [buy me a coffee](https://www.buymeacoffee.com/thirawat27)
   
 > ## 📌 Important Goals
